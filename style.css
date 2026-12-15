@@ -1,0 +1,94 @@
+body{
+    background:#e0e5ec;
+    padding-left: 300px;
+    padding-right: 300px;
+    padding-top: 100px;
+      place-items: center;
+      color: rgb(112, 143, 171);
+}
+
+.main{
+    border: 2px  rgb(237, 227, 227);
+    font-size: large;
+    width:500px;
+}
+.title{
+    border:none;
+    text-align: center;
+    font-size: x-large;
+    color: rgb(112, 143, 171);
+    border-radius:20px;
+    font-weight: 200;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 0px;
+    box-shadow:8px 8px 16px #b8bec7,-8px -8px 16px #ffffff;
+    border-radius: 10px; ;
+}
+.box{
+    border: 2px solid aliceblue;
+    padding-top: 20px;
+    background:#e0e5ec;
+    padding-left: 40px;
+   padding-bottom: 20px;
+   border-radius:20px;
+   text-align:center;
+   box-shadow:8px 8px 16px #b8bec7,-8px -8px 16px #ffffff;
+}
+.sentence{
+    font-size: large;
+    text-align: center;
+    color: rgb(112, 143, 171);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+#guessInput{
+    border-color: aliceblue;
+    width: 250px;
+    height: 30px;
+    border-radius: 5px;
+    text-align: center;
+
+}
+#submitGuess{
+    border:none;
+    width: 100px;
+    height: 30px;
+    border-radius: 12px;
+    text-align: center;
+    color: rgb(112, 143, 171);
+    box-shadow:5px 5px 10px #b8bec7,-5px 5px 10px #ffffff;
+    background:#e0e5ec;
+    margin-left:30px;
+    cursor:pointer;
+}
+#message{
+    font-size: large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: 2px solid rgb(140, 105, 179);
+    border-color: antiquewhite;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+
+}
+#attempt{
+    font-size: large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(112, 143, 171);
+    padding: 10px;
+    text-align: center;
+}
+#resetButton{
+    background:#e0e5ec;
+    border:none;
+    width: 100px;
+    height: 30px;
+    border-radius: 12px;
+    text-align: center;
+    color: rgb(112, 143, 171);
+    margin-left:30px;
+    margin-left: 160px;
+    box-shadow:5px 5px 10px #b8bec7,-5px 5px 10px #ffffff;
+    cursor:pointer;
+}
+
